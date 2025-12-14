@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/vite.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ПоліМакс - Дієтичні добавки для здоров'я 🇺🇦</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reset-css@5.0.2/reset.min.css">
+    <link rel="stylesheet" href="/src/styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <nav class="navbar">
+          <div class="logo">
+            <h1>🌿 ПоліМакс</h1>
+            <span class="slogan">Здоров'я нації - наша мета!</span>
+          </div>
+          <ul class="nav-menu">
+            <li><a href="#home">Головна</a></li>
+            <li><a href="#products">Продукти</a></li>
+            <li><a href="#about">Про нас</a></li>
+            <li><a href="#reviews">Відгуки</a></li>
+            <li><a href="#contact">Контакти</a></li>
+          </ul>
+          <div class="cart-icon" onclick="openCartDialog()">
+            <span class="cart">🛒</span>
+            <span class="cart-count" id="cartCount">0</span>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <h2 class="hero-title">Твоє здоров'я - наш пріоритет</h2>
+          <p class="hero-text">Найкращі дієтичні добавки від українського виробника. Якість перевірена часом!</p>
+          <button class="btn btn-primary" onclick="scrollToProducts()">Переглянути каталог</button>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?w=600" alt="Вітаміни">
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container">
+        <h2 class="section-title">Чому обирають нас?</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">✅</div>
+            <h3>100% Натурально</h3>
+            <p>Тільки природні інгредієнти без хімії</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🇺🇦</div>
+            <h3>Українське виробництво</h3>
+            <p>Підтримуємо вітчизняного виробника</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🚚</div>
+            <h3>Швидка доставка</h3>
+            <p>Доставка по всій Україні за 1-2 дні</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">💯</div>
+            <h3>Гарантія якості</h3>
+            <p>Сертифіковані продукти з гарантією</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="products">
+      <div class="container">
+        <h2 class="section-title">Наші продукти</h2>
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container">
+        <h2 class="section-title">Про компанію ПоліМакс</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>Компанія <strong>ПоліМакс</strong> - це український виробник дієтичних добавок преміум класу. Ми працюємо на ринку з 2015 року і за цей час завоювали довіру тисяч клієнтів по всій країні.</p>
+            <p>Наша місія - зробити якісні вітаміни та добавки доступними для кожного українця. Всі наші продукти проходять суворий контроль якості та мають необхідні сертифікати.</p>
+          </div>
+          <div class="about-stats">
+            <div class="stat-item">
+              <h3 class="stat-number">10000+</h3>
+              <p>Задоволених клієнтів</p>
+            </div>
+            <div class="stat-item">
+              <h3 class="stat-number">50+</h3>
+              <p>Продуктів в асортименті</p>
+            </div>
+            <div class="stat-item">
+              <h3 class="stat-number">8</h3>
+              <p>Років на ринку</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+      <div class="container">
+        <h2 class="section-title">Що кажуть наші клієнти</h2>
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <p class="review-text">"Замовляю вже втретє! Якість на висоті, доставка швидка. Рекомендую!"</p>
+            <p class="review-author">- Оксана М., Київ</p>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <p class="review-text">"Нарешті знайшов якісні українські вітаміни. Ціна адекватна, ефект відчутний!"</p>
+            <p class="review-author">- Микола С., Львів</p>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <p class="review-text">"Дуже задоволена покупкою. Консультанти допомогли підібрати потрібний комплекс."</p>
+            <p class="review-author">- Марина П., Одеса</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">Зв'яжіться з нами</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <h3>Контактна інформація</h3>
+            <p>📞 Телефон: +380 (99) 123-45-67</p>
+            <p>📧 Email: info@polymax.ua</p>
+            <p>📍 Адреса: м. Київ, вул. Хрещатик, 1</p>
+            <p>🕐 Графік роботи: Пн-Пт 9:00-18:00</p>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <input type="text" placeholder="Ваше ім'я" required class="form-input">
+            <input type="email" placeholder="Ваш email" required class="form-input">
+            <textarea placeholder="Ваше повідомлення" rows="5" required class="form-textarea"></textarea>
+            <button type="submit" class="btn btn-primary">Відправити</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>🌿 ПоліМакс</h4>
+            <p>Український виробник дієтичних добавок</p>
+          </div>
+          <div class="footer-section">
+            <h4>Навігація</h4>
+            <ul>
+              <li><a href="#home">Головна</a></li>
+              <li><a href="#products">Продукти</a></li>
+              <li><a href="#about">Про нас</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Контакти</h4>
+            <p>info@polymax.ua</p>
+            <p>+380 (99) 123-45-67</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 ПоліМакс. Всі права захищені.</p>
+        </div>
+      </div>
+    </footer>
+
+    <dialog id="cartDialog" class="cart-dialog">
+      <div class="dialog-header">
+        <h2>🛒 Ваша корзина</h2>
+        <button class="close-dialog" onclick="closeCartDialog()">✕</button>
+      </div>
+      <div class="dialog-content" id="cartContent">
+        <p class="empty-cart">Корзина порожня</p>
+      </div>
+      <div class="dialog-footer">
+        <div class="cart-total">
+          <strong>Разом:</strong>
+          <span id="cartTotal">0 грн</span>
+        </div>
+        <button class="btn btn-primary" onclick="checkout()">Оформити замовлення</button>
+      </div>
+    </dialog>
+
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
+</html>
